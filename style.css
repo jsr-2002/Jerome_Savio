@@ -1,0 +1,94 @@
+
+/* Dark Modern Theme for 100SMILES Dental Care */
+:root{
+  --bg:#0e1a25;
+  --bg-2:#152635;
+  --card:#1b2c3b;
+  --text:#ffffff;
+  --muted:#d1d1d1;
+  --accent:#0f6fa1;
+  --accent-2:#14a1d9;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:'Open Sans',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+img{max-width:100%;display:block}
+
+header{
+  position:sticky; top:0; z-index:1000;
+  background:rgba(14,26,37,0.9); backdrop-filter: blur(6px);
+  border-bottom:1px solid rgba(255,255,255,0.06);
+}
+header .wrap{
+  max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;
+  padding:12px 16px;
+}
+.logo-area{display:flex;align-items:center;gap:12px}
+.logo-area img{height:44px;width:auto;border-radius:10px}
+.logo-text{font-family:'Roboto Slab',serif;font-size:1.1rem;letter-spacing:.5px}
+
+nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0}
+nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:10px;transition:all .2s}
+nav a:hover, nav a.active{color:#fff;background:rgba(255,255,255,0.06)}
+
+main{max-width:1100px;margin:0 auto;padding:24px 16px}
+
+.hero{
+  border-radius:22px;
+  background:linear-gradient(150deg, rgba(20,33,46,1) 0%, rgba(15,111,161,0.25) 100%),
+             url('../images/AdobeStock_283903376.jpeg') center/cover no-repeat;
+  padding:72px 28px; text-align:center; overflow:hidden;
+  border:1px solid rgba(255,255,255,0.06);
+}
+.hero h1{font-family:'Roboto Slab',serif;font-size:2rem;margin:0 0 10px}
+.hero p{color:var(--muted);margin:0 0 18px}
+.btn{
+  display:inline-block;border:1px solid var(--accent);padding:10px 16px;border-radius:999px;
+  text-decoration:none;color:#fff;background:linear-gradient(180deg,var(--accent),var(--accent-2));
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.btn:hover{transform:translateY(-2px); box-shadow:0 8px 22px rgba(20,161,217,0.25)}
+
+.section{margin-top:28px}
+
+.promo .cards, .services-grid, .team-grid{
+  display:grid; gap:16px;
+}
+.promo .cards{grid-template-columns:1fr;}
+
+.card{
+  background:var(--card); border:1px solid rgba(255,255,255,0.06); border-radius:18px; padding:18px;
+}
+.card h3{margin:8px 0 6px; font-family:'Roboto Slab',serif}
+
+.intro, .about{background:var(--bg-2);border:1px solid rgba(255,255,255,0.06);border-radius:18px;padding:18px}
+
+.team-grid{grid-template-columns:1fr}
+.team-member{background:var(--card);border:1px solid rgba(255,255,255,0.06);border-radius:18px;padding:16px}
+.team-member h3{margin:10px 0 6px; font-size:1.05rem}
+.team-member p{color:var(--muted)}
+
+.services-grid{grid-template-columns:1fr}
+.service{display:flex;flex-direction:column;gap:10px}
+.service h3{margin:6px 0}
+
+.articles a{color:var(--accent-2); text-decoration:none}
+.articles a:hover{text-decoration:underline}
+
+footer{
+  margin-top:28px;padding:22px 16px;text-align:center;color:var(--muted);
+  border-top:1px solid rgba(255,255,255,0.06);
+}
+
+/* Tablet and up */
+@media (min-width: 720px){
+  .promo .cards{grid-template-columns:repeat(2,1fr)}
+  .team-grid{grid-template-columns:repeat(2,1fr)}
+  .services-grid{grid-template-columns:repeat(3,1fr)}
+  .hero h1{font-size:2.4rem}
+}
+
+/* Header layout tweak */
+.header-inline{display:flex;align-items:center;justify-content:space-between}
+}
+
